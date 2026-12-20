@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1210">
+<title>Cart | FrameForge</title>
+<meta name="description" content="Review your FrameForge cart and check out with cash on delivery.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Cairo:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap bar">
+  <a class="logo" href="index.html" aria-label="FrameForge home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1.5" y="1.5" width="37" height="37" rx="9" fill="#121d19" stroke="#e3b04b" stroke-width="2"/><g transform="translate(20 20)" fill="#e3b04b"><circle r="14" fill="none" stroke="#e3b04b" stroke-opacity=".35" stroke-width="1.5"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(0)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(72)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(144)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(216)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(288)"/><circle r="2.6" fill="#0b1210"/></g></svg><span>Frame<b>Forge</b></span></a>
+  <nav class="nav" id="main-nav" aria-label="Main"><a href="index.html">Home</a><a href="nvidia.html">NVIDIA</a><a href="amd.html">AMD</a><a href="intel.html">Intel Arc</a><a href="about.html">About us</a><a href="contact.html">Contact us</a></nav>
+  <div class="tools">
+    <div class="auth-area" id="auth-area"><a class="btn btn-ghost btn-sm" href="signin.html">Sign in</a><a class="btn btn-gold btn-sm" href="signup.html">Sign up</a></div>
+    <a class="cart-link" href="cart.html" aria-label="Cart"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.2a1.5 1.5 0 0 0 1.5-1.1L20 8H6.2"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></svg><span class="badge cart-count">0</span></a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</div></header>
+<main id="main">
+<section class="page-head traces"><div class="wrap">
+  <div class="crumbs"><a href="index.html">Home</a> / Cart</div>
+  <h1>Your cart</h1></div></section>
+<div id="cart-root">
+  <div id="cart-view"></div>
+  <div id="order-done" hidden><div class="wrap success">
+    <div class="tick"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h2>Thank you, <span id="order-name"></span>.</h2>
+    <p class="muted" style="margin-top:10px">Your order is placed. Keep this number for reference:</p>
+    <div class="oid" id="order-id"></div>
+    <p class="muted" style="margin-top:18px">This is a demo store, so nothing will actually be shipped.</p>
+    <p style="margin-top:22px"><a class="btn btn-gold" href="index.html">Back to the store</a></p>
+  </div></div>
+</div></main>
+<footer class="site-footer"><div class="pcie" aria-hidden="true"></div>
+<div class="wrap foot-grid">
+  <div><a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1.5" y="1.5" width="37" height="37" rx="9" fill="#121d19" stroke="#e3b04b" stroke-width="2"/><g transform="translate(20 20)" fill="#e3b04b"><circle r="14" fill="none" stroke="#e3b04b" stroke-opacity=".35" stroke-width="1.5"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(0)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(72)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(144)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(216)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(288)"/><circle r="2.6" fill="#0b1210"/></g></svg><span>Frame<b>Forge</b></span></a>
+    <p>Genuine graphics cards, bench-tested and delivered across Egypt.</p>
+    <p class="foot-ar" lang="ar" dir="rtl">كروت شاشة أصلية بضمان محلي.</p></div>
+  <div><h4>Shop</h4><ul><li><a href="nvidia.html">NVIDIA GeForce</a></li><li><a href="amd.html">AMD Radeon</a></li><li><a href="intel.html">Intel Arc</a></li><li><a href="cart.html">Your cart</a></li></ul></div>
+  <div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact us</a></li><li><a href="contact.html#faq">Delivery and warranty</a></li></ul></div>
+  <div><h4>Account</h4><ul><li><a href="signin.html">Sign in</a></li><li><a href="signup.html">Create an account</a></li><li><a href="index.html#finder">Card finder</a></li></ul></div>
+</div>
+<div class="wrap legal"><span>© <span data-year>2026</span> FrameForge. All rights reserved.</span><span>Demo store for a web design course: accounts, carts and messages stay in your browser.</span></div>
+</footer>
+</body>
+</html>

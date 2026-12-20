@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b1210">
+<title>Create an account | FrameForge</title>
+<meta name="description" content="Create a FrameForge account to save your details and check out faster.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Cairo:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap bar">
+  <a class="logo" href="index.html" aria-label="FrameForge home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1.5" y="1.5" width="37" height="37" rx="9" fill="#121d19" stroke="#e3b04b" stroke-width="2"/><g transform="translate(20 20)" fill="#e3b04b"><circle r="14" fill="none" stroke="#e3b04b" stroke-opacity=".35" stroke-width="1.5"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(0)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(72)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(144)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(216)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(288)"/><circle r="2.6" fill="#0b1210"/></g></svg><span>Frame<b>Forge</b></span></a>
+  <nav class="nav" id="main-nav" aria-label="Main"><a href="index.html">Home</a><a href="nvidia.html">NVIDIA</a><a href="amd.html">AMD</a><a href="intel.html">Intel Arc</a><a href="about.html">About us</a><a href="contact.html">Contact us</a></nav>
+  <div class="tools">
+    <div class="auth-area" id="auth-area"><a class="btn btn-ghost btn-sm" href="signin.html">Sign in</a><a class="btn btn-gold btn-sm" href="signup.html">Sign up</a></div>
+    <a class="cart-link" href="cart.html" aria-label="Cart"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.2a1.5 1.5 0 0 0 1.5-1.1L20 8H6.2"/><circle cx="9.5" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></svg><span class="badge cart-count">0</span></a>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</div></header>
+<main id="main"><div class="wrap auth">
+  <div class="form-card"><h1>Create your account</h1><p>It takes under a minute.</p>
+    <form id="signup-form" novalidate>
+      <div class="field"><label for="su-name">Full name</label><input id="su-name" autocomplete="name" placeholder="Ahmed Hassan" required><span class="err"></span></div>
+      <div class="field"><label for="su-email">Email</label><input id="su-email" type="email" autocomplete="email" placeholder="name@example.com" required><span class="err"></span></div>
+      <div class="field"><label for="su-phone">Mobile number <span class="muted">(optional)</span></label><input id="su-phone" type="tel" autocomplete="tel" placeholder="+20 100 123 4567"><span class="err"></span></div>
+      <div class="two">
+        <div class="field"><label for="su-pass">Password</label><div class="pw"><input id="su-pass" type="password" autocomplete="new-password" required><button type="button" aria-pressed="false">Show</button></div><span class="err"></span></div>
+        <div class="field"><label for="su-pass2">Confirm password</label><input id="su-pass2" type="password" autocomplete="new-password" required><span class="err"></span></div>
+      </div>
+      <div class="strength" id="strength" data-s="0" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <p class="hint" style="margin:6px 0 16px">At least 8 characters. Mix upper and lower case, numbers and symbols for a stronger password.</p>
+      <label class="check"><input id="su-terms" type="checkbox"> I agree to the terms of sale and the privacy policy.</label>
+      <button class="btn btn-gold btn-block" type="submit">Create account</button>
+      <div class="form-msg" role="alert"></div>
+    </form>
+    <p class="alt-line">Already registered? <a href="signin.html">Sign in</a></p>
+    <p class="note">Demo store: accounts are saved in this browser only.</p></div>
+  <div class="auth-side"><img src="img/hero-gpu.svg" alt="Three-fan graphics card" width="720" height="300">
+<ul class="checks"><li><span><b>Faster checkout.</b> Your name is filled in for you.</span></li><li><span><b>Your cart stays put.</b> Come back later and carry on.</span></li><li><span><b>Back to shopping.</b> <a href="index.html">Return to the home page</a></span></li></ul></div>
+</div></main>
+<footer class="site-footer"><div class="pcie" aria-hidden="true"></div>
+<div class="wrap foot-grid">
+  <div><a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="1.5" y="1.5" width="37" height="37" rx="9" fill="#121d19" stroke="#e3b04b" stroke-width="2"/><g transform="translate(20 20)" fill="#e3b04b"><circle r="14" fill="none" stroke="#e3b04b" stroke-opacity=".35" stroke-width="1.5"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(0)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(72)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(144)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(216)"/><path d="M2.5 -1.5C6 -9 11 -9.5 12.5 -5C11 -3 7 0 4 1z" transform="rotate(288)"/><circle r="2.6" fill="#0b1210"/></g></svg><span>Frame<b>Forge</b></span></a>
+    <p>Genuine graphics cards, bench-tested and delivered across Egypt.</p>
+    <p class="foot-ar" lang="ar" dir="rtl">كروت شاشة أصلية بضمان محلي.</p></div>
+  <div><h4>Shop</h4><ul><li><a href="nvidia.html">NVIDIA GeForce</a></li><li><a href="amd.html">AMD Radeon</a></li><li><a href="intel.html">Intel Arc</a></li><li><a href="cart.html">Your cart</a></li></ul></div>
+  <div><h4>Company</h4><ul><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact us</a></li><li><a href="contact.html#faq">Delivery and warranty</a></li></ul></div>
+  <div><h4>Account</h4><ul><li><a href="signin.html">Sign in</a></li><li><a href="signup.html">Create an account</a></li><li><a href="index.html#finder">Card finder</a></li></ul></div>
+</div>
+<div class="wrap legal"><span>© <span data-year>2026</span> FrameForge. All rights reserved.</span><span>Demo store for a web design course: accounts, carts and messages stay in your browser.</span></div>
+</footer>
+</body>
+</html>
