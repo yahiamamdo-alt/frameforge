@@ -183,7 +183,7 @@
       var html;
       if (fit) {
         html = '<span class="k">Best match for ' + res + '</span>' +
-          '<img src="img/' + esc(fit.img) + '.svg" alt="' + esc(fit.name) + ' graphics card" width="720" height="300">' +
+          '<img src="' + esc(fit.img) + '.svg" alt="' + esc(fit.name) + ' graphics card" width="720" height="300">' +
           '<h3>' + esc(fit.name) + '</h3>' +
           '<p class="why">' + esc(fit.why) + '</p>' +
           '<div class="buy"><span class="price">' + money(fit.price) + '</span>' +
@@ -330,7 +330,7 @@
       var ship = sub >= FREE_SHIP ? 0 : SHIP;
       var items = c.map(function (i) {
         return '<article class="cart-item" data-id="' + esc(i.id) + '">' +
-          '<img src="img/' + esc(i.img) + '.svg" alt="" width="150" height="63">' +
+          '<img src="' + esc(i.img) + '.svg" alt="" width="150" height="63">' +
           '<div><h3>' + esc(i.name) + '</h3><div class="u">' + money(i.price) + ' each</div>' +
           '<div class="qty" role="group" aria-label="Quantity for ' + esc(i.name) + '"><button type="button" data-act="dec" aria-label="Decrease quantity">−</button><output>' + i.qty + '</output><button type="button" data-act="inc" aria-label="Increase quantity">+</button></div>' +
           '<div><button class="link-btn" type="button" data-act="rm">Remove</button></div></div>' +
